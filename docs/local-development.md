@@ -14,7 +14,9 @@ docker compose up --build
 
 Open http://localhost:3000. The header shows the logo on the left, and the hero reads `Studio Luce: L’Anima del Vetro`. Under `Artigianato Senza Tempo`, the collection cards link to a detail page for each folder in `content/collezione/`.
 
-The container runs `vite dev` through vinext, on port 3000, bound to every interface. Source edits on the host are visible in the container. Installed packages stay in the `web_node_modules` volume.
+The container runs `vite dev` through vinext, on port 3000, bound to every interface. Source edits on the host are visible in the container. Installed packages stay in the `web_node_modules` volume. In Docker Desktop the container is `studio-luce-web-1`.
+
+The dev image is Debian slim and installs `ca-certificates`. Without that package the Workers runtime exits immediately, because it cannot load a system CA bundle.
 
 `npm run dev` still starts the Next.js dev server. The Worker runtime used in production is the vinext server.
 
