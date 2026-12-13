@@ -2,6 +2,8 @@
   color-scheme: dark;
   /* Page ground. The logo file is still gold on black; lighten below knocks that black out. */
   background: #710900;
+  /* One slight corner for every framed control, card, and photograph. */
+  --corner: 0.5rem;
   color: #e6c35c;
   font-family: Didot, "Bodoni MT", Palatino, "Palatino Linotype", "Times New Roman", serif;
 }
@@ -115,6 +117,29 @@ body {
   font-weight: 500;
   line-height: 1.05;
   letter-spacing: 0.01em;
+}
+
+.hero,
+.hero-cta,
+.murano-note,
+.craft-figure,
+.collection-card,
+.piece-figure,
+.piece-stage,
+.piece-thumbs button,
+.viewer-nav,
+.viewer-menu button,
+.viewer-layout img {
+  border-radius: var(--corner);
+}
+
+/* Clip photographs to the rounded frame. The figure rules already hide overflow. */
+.hero,
+.collection-card,
+.piece-stage,
+.piece-thumbs button,
+.viewer-menu button {
+  overflow: hidden;
 }
 
 .hero-cta {

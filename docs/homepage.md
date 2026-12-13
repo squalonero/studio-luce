@@ -10,6 +10,8 @@ Below the hero, `Artigianato Senza Tempo` is a two-column block. The copy sits o
 
 Under that block, the collection section shows a centered title and subtitle, then the cards loaded from `content/collezione/`. See [Collezione](collezione.md).
 
+Framed controls, cards, and photographs share a slight corner, `0.5rem`. That covers the hero, the collection button, the Murano box, the craft photograph, the collection cards, the detail cover, the gallery frame, the thumbnails, and the lightbox controls. The logo and the text links stay square, because they are not framed blocks.
+
 The section content fades in as it enters the viewport. See [Motion](motion.md).
 
 The document language is Italian. The browser title is Studio Luce.
