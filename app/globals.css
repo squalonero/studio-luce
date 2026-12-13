@@ -20,7 +20,8 @@ body {
 .site-header {
   display: flex;
   align-items: center;
-  justify-content: flex-start;
+  justify-content: space-between;
+  gap: 1.25rem;
   padding: 1.25rem 1.75rem 0.5rem;
 }
 
@@ -35,6 +36,23 @@ body {
   width: auto;
   /* Black in the PNG becomes the page color. Gold stays, because it is lighter in every channel. */
   mix-blend-mode: lighten;
+}
+
+.site-nav a {
+  color: #e6c35c;
+  font-size: 0.95rem;
+  letter-spacing: 0.14em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.site-nav a:hover {
+  text-decoration: underline;
+}
+
+.site-nav a:focus-visible {
+  outline: 2px solid #e6c35c;
+  outline-offset: 3px;
 }
 
 .site-footer {

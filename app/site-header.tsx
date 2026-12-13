@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-/** Brand header. The logo file already contains the mark and the wordmark. */
+/** Brand header. The logo sits on the left. Contatti scrolls to the footer. */
 export function SiteHeader() {
   return (
     <header className="site-header">
@@ -13,6 +13,9 @@ export function SiteHeader() {
           alt="Studio Luce"
         />
       </Link>
+      <nav className="site-nav" aria-label="Menu">
+        <a href="#contatti">Contatti</a>
+      </nav>
     </header>
   );
 }

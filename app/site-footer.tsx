@@ -1,7 +1,7 @@
 /** Closing contacts. The addresses are the links, so they can be opened from the page. */
 export function SiteFooter() {
   return (
-    <footer className="site-footer">
+    <footer className="site-footer" id="contatti">
       <p className="site-footer-label">Contatti</p>
       <ul>
         <li>
