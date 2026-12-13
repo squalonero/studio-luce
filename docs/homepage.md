@@ -2,7 +2,7 @@
 
 The home route is `app/page.tsx`.
 
-The header places `public/logo.png` on the left. The footer closes every page with the contacts: `davidecuc@hotmail.it` and `346 703 6081`. The email opens a mail message. The telephone link is `tel:+393467036081`. The logo is `2.375rem` tall, and `1.625rem` on narrow screens. The file is the gold mark together with the words Studio Luce, on a black ground. The page background is the same black, so the rectangle around the logo does not show.
+The header places `public/logo.png` on the left. The footer closes every page with the contacts: `davidecuc@hotmail.it` and `346 703 6081`. The email opens a mail message. The telephone link is `tel:+393467036081`. The logo is `2.375rem` tall, and `1.625rem` on narrow screens. The file is the gold mark together with the words Studio Luce, on a black ground. The page background is `#710900`. The logo uses `mix-blend-mode: lighten`, so that black plate takes the page color and the gold mark stays.
 
 Under the header, the hero heading is the single line `Studio Luce: L’Anima del Vetro`. Under the heading, the link `Collezione` scrolls to `#collezione`. The scroll is smooth, and it is instant when the visitor prefers reduced motion. The section background is `public/hero-applique.jpg`, a wall lamp under a painted frieze, cropped toward the lower right. A black veil at 68% opacity covers the photograph so the gold title stays in front.
 

@@ -1,7 +1,7 @@
 :root {
   color-scheme: dark;
-  /* The logo is gold on black. The page uses the same ground so the file's background disappears. */
-  background: #000000;
+  /* Page ground. The logo file is still gold on black; lighten below knocks that black out. */
+  background: #710900;
   color: #e6c35c;
   font-family: Didot, "Bodoni MT", Palatino, "Palatino Linotype", "Times New Roman", serif;
 }
@@ -31,6 +31,8 @@ body {
   display: block;
   height: 2.375rem;
   width: auto;
+  /* Black in the PNG becomes the page color. Gold stays, because it is lighter in every channel. */
+  mix-blend-mode: lighten;
 }
 
 .site-footer {
@@ -86,7 +88,7 @@ body {
   padding: 2.5rem 1.5rem 4rem;
   text-align: center;
   /* The lamp sits low and to the right, so the crop keeps that part of the frame. */
-  background: #000000 url("/hero-applique.jpg") 72% 62% / cover no-repeat;
+  background: #710900 url("/hero-applique.jpg") 72% 62% / cover no-repeat;
 }
 
 /* Opaque dark veil. The photograph stays visible, and the gold title stays readable. */
