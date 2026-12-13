@@ -1,7 +1,7 @@
 :root {
   color-scheme: dark;
   /* Page ground. The logo file is still gold on black; lighten below knocks that black out. */
-  background: #710900;
+  background: #5C0700;
   /* One slight corner for every framed control, card, and photograph. */
   --corner: 0.5rem;
   color: #e6c35c;
@@ -90,7 +90,7 @@ body {
   padding: 2.5rem 1.5rem 4rem;
   text-align: center;
   /* The lamp sits low and to the right, so the crop keeps that part of the frame. */
-  background: #710900 url("/hero-applique.jpg") 72% 62% / cover no-repeat;
+  background: #5C0700 url("/hero-applique.jpg") 72% 62% / cover no-repeat;
 }
 
 /* Opaque dark veil. The photograph stays visible, and the gold title stays readable. */
